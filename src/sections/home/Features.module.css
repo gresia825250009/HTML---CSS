@@ -1,0 +1,53 @@
+.grid {
+  max-width: 860px;
+  margin: 0 auto;
+}
+
+.card {
+  position: relative;
+  height: 100%;
+  padding: 26px 24px;
+  overflow: hidden;
+  border-radius: 4px;
+  background: #fff;
+  box-shadow: 0 4px 26px rgba(20, 34, 74, 0.08);
+  transition: all 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 34px rgba(20, 34, 74, 0.15);
+}
+
+.card h4 {
+  font-size: 18px;
+}
+
+.icon {
+  display: block;
+  margin-bottom: 14px;
+  font-size: 30px;
+  color: var(--navy);
+  transition: transform 0.5s;
+}
+
+.card:hover .icon {
+  transform: rotateY(360deg);
+  color: var(--blue);
+}
+
+.corner {
+  position: absolute;
+  top: -34px;
+  right: -34px;
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: rgba(14, 165, 234, 0.75);
+  transform: scale(0);
+  transition: transform 0.5s;
+}
+
+.card:hover .corner {
+  transform: scale(1);
+}

@@ -1,0 +1,84 @@
+:root {
+  --blue: #0ea5ea;
+  --navy: #14224a;
+  --navy-deep: #0b1630;
+  --muted: #8a90a0;
+  --grey: #f4f6fa;
+  --blue-soft: #eef4fb;
+  --font-head: "Playfair Display", serif;
+  --font-body: "Work Sans", sans-serif;
+  --font-script: "Great Vibes", cursive;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--navy);
+  background: #fff;
+  overflow-x: hidden;
+}
+
+a {
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-head);
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.section-pad {
+  padding: 90px 0;
+}
+
+.bg-grey {
+  background: var(--grey);
+}
+
+.bg-soft {
+  background: var(--blue-soft);
+}
+
+.muted-text {
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.page-enter {
+  animation: page-enter 0.7s ease both;
+}
+
+@keyframes page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .section-pad {
+    padding: 60px 0;
+  }
+}

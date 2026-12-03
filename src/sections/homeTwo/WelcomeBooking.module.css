@@ -1,0 +1,44 @@
+.photo {
+  height: 150px;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.title {
+  margin-top: 10px;
+  font-size: 22px;
+  line-height: 1.25;
+}
+
+.intro {
+  margin-top: 16px;
+}
+
+.intro span {
+  float: left;
+  margin: 4px 6px 0 0;
+  font-family: var(--font-head);
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 0.9;
+  color: var(--navy);
+}
+
+.more {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.more:hover {
+  color: var(--blue);
+}
+
+.more i {
+  margin-left: 6px;
+  transition: transform 0.3s;
+}
+
+.more:hover i {
+  transform: translateX(6px);
+}

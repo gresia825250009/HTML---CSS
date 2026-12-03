@@ -1,0 +1,95 @@
+.hero {
+  position: relative;
+  height: 560px;
+  overflow: hidden;
+  background: var(--navy-deep);
+}
+
+.short {
+  height: 520px;
+}
+
+.slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 1s ease;
+}
+
+.active {
+  z-index: 1;
+  opacity: 1;
+}
+
+.bg {
+  position: absolute;
+  inset: 0;
+}
+
+.active .bg img {
+  animation: zoom-out 8s ease-out both;
+}
+
+@keyframes zoom-out {
+  from {
+    transform: scale(1.12);
+  }
+
+  to {
+    transform: scale(1);
+  }
+}
+
+.shade {
+  position: absolute;
+  inset: 0;
+  background: rgba(8, 20, 60, 0.35);
+}
+
+.shadeSoft {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.25), rgba(0, 0, 0, 0));
+}
+
+.arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 5;
+  width: 46px;
+  height: 46px;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: #fff;
+  font-size: 16px;
+  transform: translateY(-50%);
+  transition: all 0.3s;
+}
+
+.arrow:hover {
+  background: var(--blue);
+  transform: translateY(-50%) scale(1.1);
+}
+
+.left {
+  left: 20px;
+}
+
+.right {
+  right: 20px;
+}
+
+.solid {
+  background: #00b2ff;
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.22);
+}
+
+@media (max-width: 767px) {
+  .hero {
+    height: 440px;
+  }
+}

@@ -1,0 +1,25 @@
+.base {
+  opacity: 0;
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.up {
+  transform: translateY(40px);
+}
+
+.left {
+  transform: translateX(-50px);
+}
+
+.right {
+  transform: translateX(50px);
+}
+
+.zoom {
+  transform: scale(0.85);
+}
+
+.base.shown {
+  opacity: 1;
+  transform: none;
+}

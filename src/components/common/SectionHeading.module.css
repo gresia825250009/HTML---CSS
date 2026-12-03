@@ -1,0 +1,57 @@
+.wrap {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.script {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.left .script {
+  justify-content: flex-start;
+  margin-bottom: 0;
+}
+
+.dash {
+  position: relative;
+  width: 40px;
+  border-top: 2px solid var(--blue);
+}
+
+.dash::before {
+  content: "";
+  position: absolute;
+  left: -12px;
+  top: -2px;
+  width: 6px;
+  border-top: 2px solid var(--blue);
+}
+
+.text {
+  font-family: var(--font-script);
+  font-size: 30px;
+  line-height: 1;
+  color: var(--blue);
+}
+
+.wrap h2 {
+  font-size: 36px;
+  margin: 6px 0 0;
+}
+
+.light h2 {
+  color: #fff;
+}
+
+.left {
+  margin-bottom: 0;
+}
+
+@media (max-width: 767px) {
+  .wrap h2 {
+    font-size: 28px;
+  }
+}

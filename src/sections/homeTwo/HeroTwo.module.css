@@ -1,0 +1,70 @@
+.caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 40px;
+  z-index: 3;
+  color: #fff;
+}
+
+.caption > * {
+  max-width: 420px;
+  margin-left: 0;
+}
+
+.caption h1 {
+  margin-bottom: 12px;
+  font-size: 52px;
+  line-height: 1.15;
+  color: #fff;
+  animation: rise 0.9s ease both;
+}
+
+.caption p {
+  font-size: 12px;
+  line-height: 1.7;
+  animation: rise 0.9s 0.2s ease both;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 16px;
+  animation: rise 0.9s 0.4s ease both;
+}
+
+.play {
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--blue);
+  font-size: 11px;
+  outline: 2px dashed #fff;
+  outline-offset: 3px;
+  transition: transform 0.4s;
+}
+
+.play:hover {
+  transform: rotate(180deg) scale(1.1);
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .caption h1 {
+    font-size: 36px;
+  }
+}

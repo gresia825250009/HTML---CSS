@@ -1,0 +1,54 @@
+.caption {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-top: 80px;
+  text-align: center;
+  color: #fff;
+}
+
+.caption h1 {
+  margin: 0;
+  font-family: var(--font-script);
+  font-weight: 400;
+  font-size: 80px;
+  color: #fff;
+}
+
+.caption p {
+  margin: 6px 0 26px;
+  font-size: 18px;
+}
+
+.caption > * {
+  animation: rise 0.9s ease both;
+}
+
+.caption p {
+  animation-delay: 0.25s;
+}
+
+.caption a {
+  animation-delay: 0.5s;
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (max-width: 767px) {
+  .caption h1 {
+    font-size: 52px;
+  }
+}

@@ -1,0 +1,25 @@
+.dots {
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  margin-top: 18px;
+}
+
+.dots button {
+  width: 9px;
+  height: 9px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #b8c0c8;
+  transition: all 0.3s;
+}
+
+.dark button {
+  background: #cfd5df;
+}
+
+.dots button.on {
+  background: var(--blue);
+  box-shadow: 0 0 0 3px rgba(14, 165, 234, 0.35);
+}

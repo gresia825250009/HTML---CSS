@@ -1,0 +1,40 @@
+.photo {
+  max-width: 420px;
+  margin: 0 auto;
+  overflow: hidden;
+  aspect-ratio: 545 / 713;
+}
+
+.photo:hover img {
+  transform: scale(1.04);
+}
+
+.title {
+  margin: 10px 0 14px;
+  font-size: 34px;
+  line-height: 1.15;
+}
+
+.pointTitle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 22px 0 6px;
+  font-size: 16px;
+}
+
+.bullet {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--blue);
+  color: #fff;
+  font-size: 10px;
+}
+
+.more {
+  margin-top: 22px;
+}

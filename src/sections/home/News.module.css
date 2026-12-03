@@ -1,0 +1,75 @@
+.featured {
+  position: relative;
+  height: 100%;
+  min-height: 340px;
+  overflow: hidden;
+  border-radius: 4px;
+}
+
+.featured::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(8, 20, 50, 0.85), transparent 60%);
+}
+
+.featured:hover img {
+  transform: scale(1.08);
+}
+
+.featuredText {
+  position: absolute;
+  left: 20px;
+  right: 20px;
+  bottom: 20px;
+  z-index: 2;
+  color: #fff;
+}
+
+.featuredText span {
+  font-size: 13px;
+}
+
+.featuredText h3 {
+  margin-top: 6px;
+  font-size: 20px;
+  line-height: 1.35;
+  color: #fff;
+}
+
+.small {
+  overflow: hidden;
+  border: 1px solid #e4e8f0;
+  border-radius: 4px;
+  background: #fff;
+  transition: all 0.4s;
+}
+
+.small:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 26px rgba(20, 34, 74, 0.12);
+}
+
+.thumb {
+  height: 105px;
+}
+
+.small:hover img {
+  transform: scale(1.1);
+}
+
+.smallBody {
+  padding: 10px 12px 14px;
+}
+
+.smallBody small {
+  font-size: 10px;
+  font-weight: 600;
+  color: var(--blue);
+}
+
+.smallBody h6 {
+  margin: 4px 0 0;
+  font-size: 13px;
+  line-height: 1.4;
+}

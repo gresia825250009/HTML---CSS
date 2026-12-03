@@ -1,0 +1,13 @@
+.eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 12px;
+  color: var(--blue);
+}
+
+.eyebrow span {
+  display: inline-block;
+  width: 50px;
+  border-top: 1px solid var(--blue);
+}

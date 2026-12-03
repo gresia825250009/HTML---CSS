@@ -1,0 +1,29 @@
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-head);
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--navy);
+}
+
+.brand i {
+  font-size: 26px;
+  color: var(--blue);
+  transition: transform 0.8s ease;
+}
+
+.brand:hover i {
+  transform: rotate(360deg);
+}
+
+.brand em {
+  font-style: normal;
+  color: var(--blue);
+}
+
+.light {
+  font-size: 26px;
+  color: #fff;
+}

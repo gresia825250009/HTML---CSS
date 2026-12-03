@@ -1,0 +1,51 @@
+.section {
+  position: relative;
+  padding: 80px 0;
+  color: #fff;
+}
+
+.bg {
+  position: absolute;
+  inset: 0;
+}
+
+.shade {
+  position: absolute;
+  inset: 0;
+  background: rgba(5, 12, 28, 0.22);
+}
+
+.inner {
+  position: relative;
+  z-index: 2;
+}
+
+.heading > div {
+  margin-bottom: 40px;
+}
+
+.quote {
+  text-align: center;
+}
+
+.quote p {
+  max-width: 200px;
+  margin: 0 auto 20px;
+  font-family: var(--font-head);
+  font-size: 14px;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+.avatar {
+  width: 56px;
+  height: 56px;
+  margin: 0 auto 10px;
+  border: 2px solid #fff;
+  border-radius: 50%;
+}
+
+.quote h5 {
+  font-size: 13px;
+  color: #fff;
+}

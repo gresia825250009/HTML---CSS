@@ -1,0 +1,10 @@
+.title {
+  margin-bottom: 14px;
+  font-size: 30px;
+}
+
+.text {
+  max-width: 380px;
+  margin: 0 auto 24px;
+  font-size: 12px;
+}

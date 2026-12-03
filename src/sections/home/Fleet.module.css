@@ -1,0 +1,65 @@
+.card {
+  overflow: hidden;
+  border-radius: 4px;
+  background: #fff;
+  box-shadow: 0 4px 24px rgba(20, 34, 74, 0.08);
+  transition: all 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 16px 34px rgba(20, 34, 74, 0.16);
+}
+
+.photo {
+  height: 170px;
+  overflow: hidden;
+}
+
+.card:hover img {
+  transform: scale(1.12);
+}
+
+.body {
+  padding: 18px 20px 20px;
+}
+
+.body h4 {
+  font-size: 18px;
+}
+
+.stars {
+  margin: 6px 0 14px;
+  font-size: 11px;
+  color: #f5b301;
+}
+
+.stars span {
+  font-family: var(--font-body);
+  color: #888;
+}
+
+.foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 14px;
+  border-top: 1px solid #eee;
+}
+
+.foot small {
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.price {
+  font-size: 16px;
+  font-weight: 500;
+  color: var(--blue);
+}
+
+.card:hover .foot a {
+  background: var(--blue);
+  border-color: var(--blue);
+  color: #fff;
+}

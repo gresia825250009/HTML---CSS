@@ -1,0 +1,71 @@
+.title {
+  margin: 8px 0 28px;
+  font-size: 24px;
+}
+
+.enter {
+  animation: appear 0.6s ease both;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.card {
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid #e4e8f0;
+  border-radius: 3px;
+  background: #fff;
+  transition: all 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 14px 30px rgba(20, 34, 74, 0.13);
+}
+
+.photo {
+  height: 150px;
+}
+
+.card:hover img {
+  transform: scale(1.1);
+}
+
+.body {
+  padding: 16px 18px 18px;
+}
+
+.tag {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 3px 10px;
+  border-radius: 12px;
+  background: #f4f4f6;
+  font-size: 10px;
+  color: #666;
+}
+
+.body h5 {
+  margin-bottom: 10px;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.body a {
+  font-size: 10px;
+  color: #666;
+}
+
+.body a:hover {
+  color: var(--blue);
+}

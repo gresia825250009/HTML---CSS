@@ -1,0 +1,67 @@
+.card {
+  overflow: hidden;
+  border-radius: 4px;
+  background: #fff;
+  box-shadow: 0 4px 26px rgba(20, 34, 74, 0.1);
+  transition: all 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+}
+
+.photo {
+  position: relative;
+  height: 230px;
+}
+
+.card:hover img {
+  transform: scale(1.06);
+}
+
+.tint {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(14, 165, 234, 0.85), rgba(14, 165, 234, 0.3));
+  opacity: 0;
+  transition: opacity 0.4s;
+}
+
+.card:hover .tint {
+  opacity: 1;
+}
+
+.share {
+  position: absolute;
+  right: 8px;
+  bottom: 0;
+  z-index: 2;
+  width: 30px;
+  height: 30px;
+  border: 0;
+  background: var(--blue);
+  color: #fff;
+  font-size: 12px;
+  transition: all 0.3s;
+}
+
+.card:hover .share {
+  background: #fff;
+  color: var(--blue);
+}
+
+.info {
+  padding: 14px 18px 16px;
+}
+
+.info h5 {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.info small {
+  font-family: var(--font-head);
+  color: #aaa;
+}

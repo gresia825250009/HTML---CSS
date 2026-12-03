@@ -1,0 +1,166 @@
+.header {
+  position: relative;
+  z-index: 800;
+  background: #fff;
+  transition: all 0.4s ease;
+}
+
+.stuck {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  animation: drop 0.5s ease both;
+}
+
+@keyframes drop {
+  from {
+    transform: translateY(-100%);
+  }
+
+  to {
+    transform: none;
+  }
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 72px;
+}
+
+.nav > ul {
+  display: flex;
+  gap: 34px;
+}
+
+.item {
+  position: relative;
+  padding: 24px 0;
+}
+
+.link {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.link.current {
+  color: var(--blue);
+}
+
+.chevron {
+  margin-left: 2px;
+  font-size: 9px;
+  color: #9aa;
+  transition: transform 0.3s;
+}
+
+.item:hover > .link, .item:hover .chevron {
+  color: var(--blue);
+}
+
+.item:hover .chevron {
+  transform: rotate(180deg);
+}
+
+.dropdown {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 220px;
+  padding: 10px 0;
+  background: #fff;
+  border-top: 2px solid var(--blue);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(14px);
+  transition: all 0.3s ease;
+}
+
+.item:hover > .dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: none;
+}
+
+.dropdown a {
+  display: block;
+  padding: 9px 22px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--navy);
+}
+
+.dropdown a:hover, .dropdown a.current {
+  padding-left: 30px;
+  color: var(--blue);
+}
+
+.burger {
+  display: none;
+  border: 0;
+  background: transparent;
+  font-size: 22px;
+  color: var(--navy);
+}
+
+@media (max-width: 991px) {
+  .burger {
+    display: block;
+  }
+
+  .nav {
+    position: absolute;
+    top: 72px;
+    left: 0;
+    right: 0;
+    max-height: 0;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+    transition: max-height 0.5s ease;
+  }
+
+  .navOpen {
+    max-height: 480px;
+    overflow-y: auto;
+  }
+
+  .nav > ul {
+    flex-direction: column;
+    gap: 0;
+    padding: 10px 20px;
+  }
+
+  .item {
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+  }
+
+  .dropdown {
+    position: static;
+    max-height: 0;
+    overflow: hidden;
+    padding: 0;
+    border-top: 0;
+    box-shadow: none;
+    opacity: 1;
+    visibility: visible;
+    transform: none;
+  }
+
+  .item:hover > .dropdown {
+    max-height: 0;
+    opacity: 1;
+    transform: none;
+  }
+
+  .open > .dropdown, .open:hover > .dropdown {
+    max-height: 200px;
+    padding: 8px 0 0;
+  }
+}

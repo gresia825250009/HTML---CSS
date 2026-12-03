@@ -1,0 +1,253 @@
+/* Yacht cards */
+.yachtCard {
+  overflow: hidden;
+  border: 1px solid #e3e9f2;
+  border-radius: 3px;
+  background: #fff;
+  transition: all 0.4s;
+}
+
+.yachtCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(20, 34, 74, 0.14);
+}
+
+.yachtCard:hover img {
+  transform: scale(1.1);
+}
+
+.yachtPhoto {
+  height: 190px;
+}
+
+.yachtBody {
+  padding: 16px 18px 18px;
+}
+
+.yachtTop {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  color: #888;
+}
+
+.yachtTop span {
+  font-weight: 600;
+  color: var(--navy);
+}
+
+.yachtTop i {
+  color: var(--blue);
+}
+
+.yachtBody h5 {
+  margin: 8px 0 6px;
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.yachtBody p {
+  margin-bottom: 12px;
+  font-size: 11px;
+  color: var(--muted);
+}
+
+.yachtFoot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.yachtFoot strong {
+  font-size: 15px;
+  color: var(--blue);
+}
+
+/* Blog cards */
+.postCard {
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid #e4e8f0;
+  border-radius: 3px;
+  background: #fff;
+  transition: all 0.4s;
+}
+
+.postCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 14px 30px rgba(20, 34, 74, 0.13);
+}
+
+.postCard:hover img {
+  transform: scale(1.1);
+}
+
+.postPhoto {
+  height: 170px;
+}
+
+.postBody {
+  padding: 16px 18px 18px;
+}
+
+.postTag {
+  display: inline-block;
+  margin-bottom: 8px;
+  padding: 3px 10px;
+  border-radius: 12px;
+  background: #f4f4f6;
+  font-size: 10px;
+  color: #666;
+}
+
+.postBody h5 {
+  margin-bottom: 10px;
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+.postBody a {
+  font-size: 10px;
+  color: #666;
+}
+
+.postBody a:hover {
+  color: var(--blue);
+}
+
+/* News feed */
+.featured {
+  position: relative;
+  height: 460px;
+  overflow: hidden;
+  border-radius: 3px;
+}
+
+.featuredPhoto {
+  position: absolute;
+  inset: 0;
+}
+
+.featuredText {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+  padding: 40px 28px 28px;
+  background: linear-gradient(to top, rgba(8, 20, 50, 0.9), transparent);
+  color: #fff;
+}
+
+.featuredText small {
+  font-size: 11px;
+  color: #fff;
+}
+
+.featuredText h4 {
+  margin: 6px 0 0;
+  font-size: 22px;
+  color: #fff;
+}
+
+.miniCard {
+  overflow: hidden;
+  border: 1px solid #e4e8f0;
+  border-radius: 3px;
+  background: #fff;
+  transition: all 0.4s;
+}
+
+.miniCard:hover {
+  transform: translateY(-5px);
+}
+
+.miniPhoto {
+  height: 110px;
+}
+
+.miniBody {
+  padding: 10px 12px 12px;
+}
+
+.miniBody span {
+  font-size: 9px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: var(--blue);
+}
+
+.miniBody h6 {
+  margin: 4px 0 0;
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+/* Contact */
+.formTitle {
+  margin-bottom: 24px;
+  font-size: 30px;
+}
+
+.input,
+.textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border: 1px solid #d6ebf6;
+  border-radius: 3px;
+  background: #eaf6fc;
+  font-family: var(--font-body);
+  font-size: 13px;
+  color: var(--navy);
+}
+
+.input:focus,
+.textarea:focus {
+  outline: none;
+  border-color: var(--blue);
+}
+
+.textarea {
+  resize: vertical;
+}
+
+.submit {
+  width: 100%;
+  margin-top: 16px;
+  padding: 12px;
+  border: 1px solid #d6ebf6;
+  border-radius: 3px;
+  background: #eaf6fc;
+  color: var(--blue);
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s;
+}
+
+.submit:hover {
+  background: var(--blue);
+  color: #fff;
+}
+
+.thanks {
+  margin: 14px 0 0;
+  font-size: 13px;
+  color: var(--blue);
+}
+
+.map iframe {
+  display: block;
+  width: 100%;
+  height: 430px;
+  border: 0;
+  border-radius: 3px;
+}
+
+@media (max-width: 767px) {
+  .featured {
+    height: 320px;
+  }
+}

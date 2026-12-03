@@ -1,0 +1,86 @@
+.plan {
+  height: 100%;
+  padding: 26px 26px 30px;
+  border-top: 3px solid var(--navy);
+  border-radius: 3px;
+  background: #fff;
+  transition: all 0.4s;
+}
+
+.plan:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 16px 34px rgba(20, 34, 74, 0.14);
+}
+
+.plan h4 {
+  margin-bottom: 16px;
+  font-size: 18px;
+}
+
+.price {
+  display: flex;
+  align-items: baseline;
+  gap: 4px;
+  margin-bottom: 16px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #e5e9f0;
+}
+
+.dollar, .amount {
+  font-family: var(--font-body);
+  font-size: 32px;
+  font-weight: 700;
+  color: #000;
+}
+
+.amount {
+  color: var(--blue);
+}
+
+.price small {
+  font-size: 11px;
+  color: #666;
+}
+
+.plan ul {
+  margin-bottom: 22px;
+}
+
+.plan li {
+  margin-bottom: 9px;
+  font-size: 11px;
+  color: var(--navy);
+}
+
+.plan li i {
+  margin-right: 4px;
+  font-size: 9px;
+  color: var(--blue);
+}
+
+.plan li.off {
+  color: #aaa;
+  text-decoration: line-through;
+}
+
+.plan a {
+  padding: 9px;
+  font-size: 11px;
+}
+
+.featured {
+  border-top-color: #061223;
+  background: #061223;
+}
+
+.featured h4, .featured li, .featured .dollar {
+  color: #fff;
+}
+
+.featured .price {
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+.featured li.off {
+  color: #889;
+}
